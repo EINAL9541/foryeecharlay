@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, Copy, RotateCcw, Send, Share2, Sparkles } from 'lucide-react';
+import { Check, Copy, Heart, RotateCcw, Send, Share2 } from 'lucide-react';
 import { anniversaryConfig, type GiftOption } from '../../data/anniversaryConfig';
 import { interpolateTemplate } from '../../utils/timeTogether';
 import { WashiTape } from '../common/WashiTape';
@@ -92,7 +92,7 @@ export function GiftVoucher({ gift, chosenAtISO, onReset }: GiftVoucherProps) {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-paper-border pb-4">
             <div>
               <p className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-widest text-terracotta-dark uppercase">
-                <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                <Heart className="h-3.5 w-3.5 fill-terracotta text-terracotta-dark" aria-hidden="true" />
                 {couple.anniversaryLabel} Keepsake
               </p>
               <h3 className="mt-1 font-hand text-3xl font-bold text-espresso sm:text-4xl">
@@ -154,12 +154,12 @@ export function GiftVoucher({ gift, chosenAtISO, onReset }: GiftVoucherProps) {
             {copied ? (
               <>
                 <Check className="h-4 w-4" aria-hidden="true" />
-                <span>Message Copied! Send it to me 💌</span>
+                <span>Message Copied! Send it to me ♡</span>
               </>
             ) : (
               <>
                 <Copy className="h-4 w-4" aria-hidden="true" />
-                <span>Send My Choice to You 💌</span>
+                <span>Send My Choice to You</span>
               </>
             )}
           </button>

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Coffee, Heart, Infinity as InfinityIcon, Sparkles } from 'lucide-react';
+import { Coffee, Flower2, Heart, Infinity as InfinityIcon } from 'lucide-react';
 import type { StickyNoteItem, StickyTone } from '../../data/anniversaryConfig';
 import { interpolateTemplate } from '../../utils/timeTogether';
 import { WashiTape } from '../common/WashiTape';
@@ -20,7 +20,7 @@ const TONE_STYLES: Record<StickyTone, string> = {
 const ICON_MAP = {
   heart: Heart,
   coffee: Coffee,
-  sparkles: Sparkles,
+  flower: Flower2,
   infinity: InfinityIcon,
 };
 

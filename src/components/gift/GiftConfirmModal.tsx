@@ -65,7 +65,7 @@ export function GiftConfirmModal({ gift, onConfirm, onCancel }: GiftConfirmModal
           id="gift-confirm-title"
           className="font-hand text-3xl leading-snug font-bold text-espresso sm:text-4xl"
         >
-          Are you sure you want to lock in {gift.title}? 💝
+          Are you sure you want to lock in {gift.title}?
         </h3>
 
         <p className="mt-2 text-sm leading-relaxed text-espresso-muted">

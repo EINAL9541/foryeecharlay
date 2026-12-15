@@ -8,7 +8,6 @@ interface WelcomeCoverProps {
   anniversaryLabel: string;
   buttonText: string;
   onEnterWithMusic: () => void;
-  onEnterSilently: () => void;
 }
 
 /**
@@ -21,7 +20,6 @@ export function WelcomeCover({
   anniversaryLabel,
   buttonText,
   onEnterWithMusic,
-  onEnterSilently,
 }: WelcomeCoverProps) {
   return (
     <motion.div
@@ -62,14 +60,6 @@ export function WelcomeCover({
         >
           <Music className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{buttonText}</span>
-        </button>
-
-        <button
-          type="button"
-          onClick={onEnterSilently}
-          className="mt-3 inline-flex min-h-[40px] items-center justify-center px-3 text-xs font-semibold text-espresso-muted underline decoration-paper-border underline-offset-4 transition-colors hover:text-espresso"
-        >
-          Open without music
         </button>
       </motion.div>
     </motion.div>

@@ -25,7 +25,7 @@ export function App() {
   const [activeTab, setActiveTab] = useState<TabId>(readTabFromHash);
   const [coverOpen, setCoverOpen] = useState<boolean>(music.showWelcomeCover);
 
-  const { isPlaying, startPlayback, pausePlayback, togglePlayback } = useBackgroundMusic({
+  const { isPlaying, startPlayback, togglePlayback } = useBackgroundMusic({
     audioSrc: music.audioSrc,
     autoPlay: music.autoPlay,
   });
@@ -51,11 +51,6 @@ export function App() {
     setCoverOpen(false);
   };
 
-  const handleEnterSilently = () => {
-    pausePlayback();
-    setCoverOpen(false);
-  };
-
   return (
     <MotionConfig reducedMotion="user">
       <div className="relative min-h-dvh">
@@ -69,7 +64,6 @@ export function App() {
               anniversaryLabel={couple.anniversaryLabel}
               buttonText={music.coverButtonText}
               onEnterWithMusic={handleEnterWithMusic}
-              onEnterSilently={handleEnterSilently}
             />
           )}
         </AnimatePresence>

@@ -2,7 +2,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 
 interface DoodleConfig {
   id: string;
-  kind: 'heart' | 'sparkle' | 'star';
+  kind: 'heart' | 'flower' | 'star';
   top: string;
   left: string;
   size: number;
@@ -14,13 +14,13 @@ interface DoodleConfig {
 
 const DOODLES: DoodleConfig[] = [
   { id: 'd1', kind: 'heart', top: '9%', left: '5%', size: 22, color: '#E6A48C', duration: 6.5, delay: 0, rotate: -12 },
-  { id: 'd2', kind: 'sparkle', top: '16%', left: '90%', size: 20, color: '#A8BFA0', duration: 5.8, delay: 0.6, rotate: 10 },
+  { id: 'd2', kind: 'flower', top: '16%', left: '90%', size: 20, color: '#A8BFA0', duration: 5.8, delay: 0.6, rotate: 10 },
   { id: 'd3', kind: 'heart', top: '34%', left: '93%', size: 18, color: '#F8D9C4', duration: 7.2, delay: 1.1, rotate: 14 },
   { id: 'd4', kind: 'star', top: '42%', left: '4%', size: 17, color: '#E6A48C', duration: 6.0, delay: 0.3, rotate: -8 },
-  { id: 'd5', kind: 'sparkle', top: '63%', left: '7%', size: 21, color: '#A8BFA0', duration: 6.8, delay: 1.5, rotate: 15 },
+  { id: 'd5', kind: 'flower', top: '63%', left: '7%', size: 21, color: '#A8BFA0', duration: 6.8, delay: 1.5, rotate: 15 },
   { id: 'd6', kind: 'heart', top: '72%', left: '91%', size: 20, color: '#E6A48C', duration: 7.4, delay: 0.8, rotate: -14 },
   { id: 'd7', kind: 'star', top: '86%', left: '12%', size: 16, color: '#C97B63', duration: 5.6, delay: 1.8, rotate: 6 },
-  { id: 'd8', kind: 'sparkle', top: '88%', left: '84%', size: 18, color: '#A8BFA0', duration: 6.4, delay: 0.4, rotate: -10 },
+  { id: 'd8', kind: 'flower', top: '88%', left: '84%', size: 18, color: '#A8BFA0', duration: 6.4, delay: 0.4, rotate: -10 },
 ];
 
 function DoodleSvg({ kind, size, color }: { kind: DoodleConfig['kind']; size: number; color: string }) {
@@ -39,17 +39,15 @@ function DoodleSvg({ kind, size, color }: { kind: DoodleConfig['kind']; size: nu
       </svg>
     );
   }
-  if (kind === 'sparkle') {
+  if (kind === 'flower') {
     return (
       <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
-        <path
-          d="M12 2.5 14.1 9.9 21.5 12l-7.4 2.1L12 21.5l-2.1-7.4L2.5 12l7.4-2.1L12 2.5Z"
-          fill={color}
-          fillOpacity="0.35"
-          stroke={color}
-          strokeWidth="1.4"
-          strokeLinejoin="round"
-        />
+        <circle cx="12" cy="7.2" r="2.7" fill={color} fillOpacity="0.35" stroke={color} strokeWidth="1.4" />
+        <circle cx="16.6" cy="10.5" r="2.7" fill={color} fillOpacity="0.35" stroke={color} strokeWidth="1.4" />
+        <circle cx="14.8" cy="15.9" r="2.7" fill={color} fillOpacity="0.35" stroke={color} strokeWidth="1.4" />
+        <circle cx="9.2" cy="15.9" r="2.7" fill={color} fillOpacity="0.35" stroke={color} strokeWidth="1.4" />
+        <circle cx="7.4" cy="10.5" r="2.7" fill={color} fillOpacity="0.35" stroke={color} strokeWidth="1.4" />
+        <circle cx="12" cy="12" r="2.1" fill="#FDF8F2" stroke={color} strokeWidth="1.4" />
       </svg>
     );
   }
@@ -68,7 +66,7 @@ function DoodleSvg({ kind, size, color }: { kind: DoodleConfig['kind']; size: nu
 }
 
 /**
- * Subtle hand-drawn hearts and sparkles floating behind the scrapbook canvas.
+ * Subtle hand-drawn hearts, blossoms, and stars floating behind the scrapbook canvas.
  */
 export function FloatingDoodles() {
   const prefersReducedMotion = useReducedMotion();

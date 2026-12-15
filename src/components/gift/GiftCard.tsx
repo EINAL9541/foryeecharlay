@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Camera, Check, Headphones, Sparkles } from 'lucide-react';
+import { Camera, Check, Headphones } from 'lucide-react';
 import type { GiftOption } from '../../data/anniversaryConfig';
 import { WashiTape } from '../common/WashiTape';
 
@@ -36,7 +36,26 @@ export function GiftIcon({
   iconName: GiftOption['iconName'];
   className?: string;
 }) {
-  if (iconName === 'perfume') return <Sparkles className={className} aria-hidden="true" />;
+  if (iconName === 'perfume') {
+    return (
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className={className}
+        aria-hidden="true"
+      >
+        <rect x="9.5" y="2.5" width="5" height="3.2" rx="1" />
+        <path d="M10.5 5.7v2M13.5 5.7v2" />
+        <path d="M8.5 7.7h7" />
+        <rect x="5.5" y="8.5" width="13" height="12.5" rx="3.5" />
+        <rect x="8.5" y="12.2" width="7" height="5" rx="1" />
+      </svg>
+    );
+  }
   if (iconName === 'headphones') return <Headphones className={className} aria-hidden="true" />;
   return <Camera className={className} aria-hidden="true" />;
 }

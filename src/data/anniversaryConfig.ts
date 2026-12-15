@@ -9,7 +9,7 @@ export interface StickyNoteItem {
   subtext?: string;
   tone: StickyTone;
   rotate: number;
-  icon: 'heart' | 'coffee' | 'sparkles' | 'infinity';
+  icon: 'heart' | 'coffee' | 'flower' | 'infinity';
 }
 
 export interface MemoryItem {
@@ -133,7 +133,7 @@ export const anniversaryConfig: AnniversaryConfig = {
         headline: '100% My Favorite Person',
         tone: 'sage',
         rotate: -1.4,
-        icon: 'sparkles',
+        icon: 'flower',
       },
       {
         id: 'forever',
@@ -152,7 +152,7 @@ export const anniversaryConfig: AnniversaryConfig = {
     audioSrc: '/music/our-song.mp3',
     autoPlay: true,
     showWelcomeCover: true,
-    coverButtonText: 'Open Our Scrapbook 💌',
+    coverButtonText: 'Open Our Scrapbook',
   },
 
   memories: [
@@ -228,7 +228,7 @@ export const anniversaryConfig: AnniversaryConfig = {
     ],
     notifications: {
       formspreeUrl: '',
-      shareMessageTemplate: 'I picked {{giftTitle}} for our 2nd anniversary! 🥰💝',
+      shareMessageTemplate: 'I picked {{giftTitle}} for our 2nd anniversary! ♡',
       telegramUsername: '',
     },
   },
