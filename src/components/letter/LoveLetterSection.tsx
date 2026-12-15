@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowRight, Heart, Lock, Sparkles } from 'lucide-react';
+import { ArrowRight, Heart, Lock } from 'lucide-react';
 import { anniversaryConfig } from '../../data/anniversaryConfig';
 import { WashiTape } from '../common/WashiTape';
 
@@ -98,8 +98,7 @@ export function LoveLetterSection({ onNextSection }: LoveLetterSectionProps) {
                       <Heart className="h-7 w-7 fill-current sm:h-8 sm:w-8" aria-hidden="true" />
                     </motion.div>
 
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-paper-border bg-paper/90 px-3.5 py-1 text-xs font-semibold text-espresso-muted shadow-xs">
-                      <Sparkles className="h-3.5 w-3.5 text-terracotta-dark" aria-hidden="true" />
+                    <span className="inline-flex items-center rounded-full border border-paper-border bg-paper/90 px-3.5 py-1 text-xs font-semibold text-espresso-muted shadow-xs">
                       {loveLetter.sealHint}
                     </span>
                   </div>
